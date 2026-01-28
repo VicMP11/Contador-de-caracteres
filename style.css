@@ -4,6 +4,12 @@ textarea {
     height: 200px;
     background-color: rgb(66, 66, 88);
     color: white;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+}
+header {
+    font-weight: bold;
 }
 main {
     display: flex;
@@ -13,4 +19,10 @@ main {
     align-items: center;
     background-color: rgb(91, 94, 131);
     color: white;
+}
+.contenedor {
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
